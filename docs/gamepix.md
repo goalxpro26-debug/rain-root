@@ -183,13 +183,17 @@ restart after L5, all passing; run 2 completed clean.)
    `~/workspace/defold/projects/rain-root-gd-extension/` back into
    the project as `gamedistribution/` (api/, ext.manifest, include/,
    lib/, manifests/, src/).
-2. Restore `game.project` from git: `[library] include_dirs =
+2. Restore `game.project`: `[library] include_dirs =
    gamedistribution` + `[gamedistribution] game_id = PLACEHOLDER`
    (no GD portal entry exists yet — get the real HEX ID from the
    portal Upload tab when one is created).
-3. Restore `main/gd_ads.lua` and the GD listener block in
-   `main/game.script` from git (the GamePix edit replaced the
-   `gd_ads.init` block with the `update()` poll and deleted gd_ads.lua).
+3. Restore `main/gd_ads.lua` from
+   `~/workspace/defold/projects/rain-root-gd-extension/gd_ads.lua.bak`
+   (preserved there because this repo's first commit is the GamePix
+   state, so git has no GD-era copy) and the GD listener block in
+   `main/game.script` (the GamePix edit replaced the
+   `gd_ads.init` block with the `update()` poll and deleted gd_ads.lua;
+   the block is the standard gd_ads.init pause/resume wiring).
 4. Rebuild with the extender reverse proxy + `--build-server
    http://127.0.0.1:8080` (GD extension needs the extender), verbs
    `resolve build bundle`, then re-zip into `dist/gd-upload/`.
