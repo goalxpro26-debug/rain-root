@@ -1,0 +1,7 @@
+boot title, unlocked=1 gdsdk=undefined
+L1 win: score=1011 stars=3
+before reload: unlocked=1
+storage before reload: {"dbs":["/data"],"lsKeys":[]}
+after reload: unlocked=1 (expect 2 if the save persisted)
+SAVE/LOAD: FAIL
+EXIT=0

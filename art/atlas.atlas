@@ -1,0 +1,42 @@
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/plot.png"
+}
+images {
+  image: "/art/mark.png"
+}
+images {
+  image: "/art/umbrella.png"
+}
+images {
+  image: "/art/customer1.png"
+}
+images {
+  image: "/art/customer2.png"
+}
+images {
+  image: "/art/customer3.png"
+}
+images {
+  image: "/art/potato.png"
+}
+images {
+  image: "/art/yam.png"
+}
+images {
+  image: "/art/taro.png"
+}
+images {
+  image: "/art/ginger.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/particle.png"
+}

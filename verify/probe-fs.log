@@ -1,0 +1,6 @@
+boot: {"module":"object","fs":false,"root":null,"data":null,"save":null}
+L1 win: score=1014
+after win: {"module":"object","fs":false,"root":null,"data":null,"save":null}
+IDB FILE_DATA keys: ["/data/.Defold"]
+save-related console lines: []
+EXIT=0

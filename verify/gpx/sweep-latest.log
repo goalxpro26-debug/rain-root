@@ -1,0 +1,16 @@
+title: {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","time":"0","paused":"0","muted":"0","auto":"0","hold":"0","mission":"","missionok":"0","stars":"0","over":"0","won":"0","ovl":"0","unlocked":"1","endp":"-","fails":"0","waves":"0","dur":"0","lost":"0","basket":"0","served":"0","cust":"0","probe":"-","probed":"0","dug":"0","clean":"0","tubers":"0","repairing":"0","digmode":"0","dbg":""}
+unlocked all: 12
+LEVEL 1: WON score=1087 time=4.6 mission=Score 700 or more missionok=true clean=4 stars=3 | mission target 700 -> PASS | 1-star 550 / 2-star 750 / 3-star 880 -> PASS
+LEVEL 2: WON score=1095 time=1.7 mission=Lose no customers missionok=true clean=4 stars=3 | mission target lose-none/cleandig -> PASS | 1-star 600 / 2-star 800 / 3-star 950 -> PASS
+LEVEL 3: WON score=1263 time=4.2 mission=Make 3 clean digs missionok=true clean=5 stars=3 | mission target lose-none/cleandig -> PASS | 1-star 650 / 2-star 850 / 3-star 1000 -> PASS
+LEVEL 4: WON score=1395 time=1.8 mission=Score 800 or more missionok=true clean=6 stars=3 | mission target 800 -> PASS | 1-star 700 / 2-star 900 / 3-star 1050 -> PASS
+LEVEL 5: WON score=1711 time=4.8 mission=Lose no customers missionok=true clean=9 stars=3 | mission target lose-none/cleandig -> PASS | 1-star 750 / 2-star 950 / 3-star 1100 -> PASS
+LEVEL 6: WON score=1695 time=1.7 mission=Make 4 clean digs missionok=true clean=8 stars=3 | mission target lose-none/cleandig -> PASS | 1-star 800 / 2-star 1000 / 3-star 1150 -> PASS
+LEVEL 7: WON score=1912 time=4.5 mission=Score 900 or more missionok=true clean=11 stars=3 | mission target 900 -> PASS | 1-star 850 / 2-star 1050 / 3-star 1200 -> PASS
+LEVEL 8: WON score=1887 time=4.5 mission=Lose no customers missionok=true clean=10 stars=3 | mission target lose-none/cleandig -> PASS | 1-star 900 / 2-star 1100 / 3-star 1250 -> PASS
+LEVEL 9: WON score=2112 time=4.7 mission=Make 4 clean digs missionok=true clean=13 stars=3 | mission target lose-none/cleandig -> PASS | 1-star 950 / 2-star 1150 / 3-star 1300 -> PASS
+LEVEL 10: WON score=2045 time=1.9 mission=Score 950 or more missionok=true clean=10 stars=3 | mission target 950 -> PASS | 1-star 1000 / 2-star 1200 / 3-star 1350 -> PASS
+LEVEL 11: WON score=2363 time=4.3 mission=Lose no customers missionok=true clean=13 stars=3 | mission target lose-none/cleandig -> PASS | 1-star 1050 / 2-star 1250 / 3-star 1400 -> PASS
+LEVEL 12: WON score=2412 time=4.6 mission=Make 5 clean digs missionok=true clean=15 stars=3 | mission target lose-none/cleandig -> PASS | 1-star 1100 / 2-star 1300 / 3-star 1450 -> PASS
+
+SWEEP: 12/12 won, 12/12 missions, 12/12 at 2+ stars
