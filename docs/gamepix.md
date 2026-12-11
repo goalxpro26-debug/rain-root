@@ -1,7 +1,7 @@
 # Rain Root — GamePix conversion notes
 
 GamePix build: `dist/html5/Rain Root/` + upload pack
-`dist/gpx-upload/` (zip 3,797,126 bytes, cover 1360x850, icon 256x256,
+`dist/gpx-upload/` (zip 3,797,116 bytes, cover 1360x850, icon 256x256,
 description/instructions/tags). GamePix SDK v3, manual lifecycle.
 Rain Root has NO GameDistribution portal entry yet (game_id was
 PLACEHOLDER; the GD pack in `dist/gd-upload/` is ready but unlisted),
@@ -171,11 +171,10 @@ restart after L5, all passing; run 2 completed clean.)
   "Cancel review" button, so it is not literally irreversible, but
   submit only the verified final build.
 - Owed preview tests: the dashboard preview still gets its normal
-  play-test (title loads, L1 plays, SDK log clean). Headless gap:
-  cross-reload save persistence over file:// does not land in
-  IndexedDB in this VM (known platform artifact, same code verified
-  in-session); confirm the unlock survives a reload on the real
-  https origin in the preview.
+  play-test (title loads, L1 plays, SDK log clean). Cross-reload save
+  persistence is now proven headless over file:// (probe above);
+  a quick unlock-survives-reload glance in the preview is still
+  worthwhile on the real https origin.
 
 ## Re-enable GameDistribution (GD lane, do NOT do this for GamePix)
 

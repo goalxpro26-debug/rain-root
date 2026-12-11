@@ -1,0 +1,6 @@
+boot1 {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","time":"0","paused":"0","muted":"0","auto":"0","hold":"0","mission":"","missionok":"0","stars":"0","over":"0","won":"0","ovl":"0","unlocked":"1","endp":"-","fails":"0","waves":"0","dur":"0","lost":"0","basket":"0","served":"0","cust":"0","probe":"-","probed":"0","dug":"0","clean":"0","tubers":"0","repairing":"0","digmode":"0","dbg":""}
+after m attempt 0 muted 1
+waiting 20s for IDBFS sync...
+indexedDB databases: /data:21 stores=FILE_DATA FILE_DATA keys=["/data/.Defold","/data/.rain_root","/data/.rain_root/rain_root.save"]
+boot2 after reload muted= 1 {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","time":"0","paused":"0","muted":"1","auto":"0","hold":"0","mission":"","missionok":"0","stars":"0","over":"0","won":"0","ovl":"0","unlocked":"1","endp":"-","fails":"0","waves":"0","dur":"0","lost":"0","basket":"0","served":"0","cust":"0","probe":"-","probed":"0","dug":"0","clean":"0","tubers":"0","repairing":"0","digmode":"0","dbg":""}
+PROBE PASS save persisted

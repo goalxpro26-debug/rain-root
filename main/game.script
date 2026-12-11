@@ -9,7 +9,11 @@ local levels = require("main.levels")
 local gpx = require("main.gpx")
 
 local GUI = "gui#gui"
-local SAVE_FILE = "rain_root"
+-- sys.get_save_file puts the save inside the persistent data root
+-- (/data/.Defold on HTML5, backed by IndexedDB). A bare filename writes
+-- to the in-memory FS root and is lost on page reload (proven by probe:
+-- IDB held only the .Defold dir, no save file, muted reset on reload).
+local SAVE_FILE = sys.get_save_file("rain_root", "rain_root.save")
 local SOUNDS = {
   "sfx_click", "sfx_probe", "sfx_dig", "sfx_pop", "sfx_serve",
   "sfx_win", "sfx_lose", "sfx_mission", "sfx_tick",
